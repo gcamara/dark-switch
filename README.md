@@ -33,3 +33,5 @@ npm run dev               # serve dev/ on :5733
 
 Site settings are stored in `chrome.storage.local` under `site:<hostname>`. The shared color
 palette is stored in `chrome.storage.sync`.
+
+<!-- quality-gate onboarding test -->
