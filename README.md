@@ -35,3 +35,4 @@ Site settings are stored in `chrome.storage.local` under `site:<hostname>`. The 
 palette is stored in `chrome.storage.sync`.
 
 <!-- quality-gate onboarding test -->
+<!-- retry -->
